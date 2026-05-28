@@ -1,0 +1,9 @@
+spring:
+  r2dbc:
+    name: postgres
+    password: password
+    url: r2dbc:postgresql://localhost:5432/students_db2
+  flyway:
+    url: jdbc:postgresql://localhost:5432/students_db2
+    user: postgres
+    password: password

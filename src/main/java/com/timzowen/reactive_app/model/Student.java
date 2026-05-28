@@ -1,0 +1,19 @@
+package com.timzowen.reactive_app.model;
+
+import lombok.*;
+import org.springframework.data.annotation.Id;
+import org.springframework.data.relational.core.mapping.Table;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+@Table("students")
+public class Student {
+    @Id
+    private Integer id;
+    private String firstName;
+    private String lastName;
+    private int age;
+}
