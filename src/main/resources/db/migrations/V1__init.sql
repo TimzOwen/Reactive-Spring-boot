@@ -1,4 +1,4 @@
-CREATE TABLE students_db2
+CREATE TABLE students
 (
     id        SERIAL NOT NULL PRIMARY KEY,
     firstname VARCHAR(250),
